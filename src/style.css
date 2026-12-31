@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #09070c;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.app {
+  max-width: 500px;
+  min-height: 100vh;
+  margin: auto;
+  padding: 25px 20px;
+  background: radial-gradient(ellipse at top right, #482044 0%, #17101e 35%, #09070c 75%);
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 3px;
+}
+
+.logo span {
+  color: #ff914d;
+}
+
+.avatar {
+  background: linear-gradient(135deg, #a34bff, #ff914d);
+  border-radius: 50%;
+  padding: 12px 16px;
+  font-weight: bold;
+}
+
+main {
+  padding-top: 45px;
+}
+
+.welcome {
+  color: #ff9a65;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 48px;
+  line-height: 1.05;
+  margin: 15px 0 30px;
+}
+
+.score, .content {
+  background: linear-gradient(135deg, #34203e, #17121e);
+  border: 1px solid #6d426f;
+  border-radius: 25px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.points {
+  font-size: 55px;
+  font-weight: 800;
+}
+
+.points span {
+  color: #ff995c;
+  font-size: 20px;
+}
+
+.progress {
+  height: 7px;
+  background: #49364c;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.progress div {
+  width: 15%;
+  height: 100%;
+  background: linear-gradient(90deg, #a34bff, #ff914d);
+  border-radius: 10px;
+}
+
+small {
+  color: #b7a9bd;
+}
+
+.add {
+  width: 100%;
+  border: none;
+  border-radius: 16px;
+  padding: 19px;
+  background: linear-gradient(100deg, #9145e8, #ff874e);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+h2 {
+  margin-top: 35px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.cards button {
+  background: #211927;
+  color: white;
+  border: 1px solid #49344f;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.cards button.selected {
+  background: linear-gradient(100deg, #9145e8, #ff874e);
+}
+
+.content {
+  margin-top: 25px;
+}
+
+footer {
+  text-align: center;
+  color: #8d7e91;
+  padding: 30px 0;
+  font-size: 12px;
+}
